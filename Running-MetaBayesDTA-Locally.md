@@ -1,5 +1,3 @@
-# Running MetaBayesDTA Locally
-
 To run MetaBayesDTA locally, we provide a docker image. Instructions on how to use this image are detailed below.
 
 ## Step One Install Docker Desktop
