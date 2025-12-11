@@ -7,6 +7,8 @@ Install docker desktop. This can be done on [Mac](https://docs.docker.com/deskto
 ## Step Two Download (pull) the Docker Container
  
 Within docker there is a terminal button in the bottom right corner
+
+<img width="361" height="127" alt="image" src="https://github.com/user-attachments/assets/cd8a5b10-b54c-4214-a68c-dc4be969ed77" />
  
 If you click this you will get a terminal, you may need to click allow.
  
